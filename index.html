@@ -416,6 +416,20 @@ details[open]{box-shadow:var(--shadow)}
   *{transition-duration:.01ms !important}
 }
 </style>
+<style id="pq-promo-css">
+.pq-promo{padding:18px 0 6px}
+.pq-promo-card{display:flex;align-items:center;gap:18px;background:linear-gradient(135deg,var(--navy),var(--navy2));border:2px solid var(--gold-bright);border-radius:22px;padding:18px 20px;text-decoration:none;color:#fff;box-shadow:0 12px 32px rgba(0,0,0,.12);transition:transform .15s ease}
+.pq-promo-card:hover{transform:translateY(-2px)}
+.pq-promo-num{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:84px;line-height:1}
+.pq-promo-num b{font-family:"Archivo",system-ui,sans-serif;font-size:52px;font-weight:900;color:#fbbf24;letter-spacing:-.03em}
+.pq-promo-num small{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#c3dcee;margin-top:4px}
+.pq-promo-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.pq-promo-k{font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#7dd3fc}
+.pq-promo-txt strong{font-family:"Archivo",system-ui,sans-serif;font-size:clamp(19px,2.4vw,25px);font-weight:900;line-height:1.15;color:#fff}
+.pq-promo-d{font-size:15px;color:#c3dcee;line-height:1.45}
+.pq-promo-go{flex:none;background:var(--gold-bright);color:#1c1005;font-weight:800;font-size:15.5px;padding:12px 20px;border-radius:999px;white-space:nowrap}
+@media (max-width:700px){.pq-promo-card{flex-wrap:wrap;gap:12px;padding:16px}.pq-promo-num{min-width:0;flex-direction:row;align-items:baseline;gap:8px}.pq-promo-num b{font-size:44px}.pq-promo-txt{flex-basis:100%}.pq-promo-go{width:100%;text-align:center}}
+</style>
 </head>
 <body>
 
@@ -427,6 +441,7 @@ details[open]{box-shadow:var(--shadow)}
       <a href="#guides">Exam Guides</a>
       <a href="#numbers">The Numbers</a>
       <a href="#quiz">Free Quiz</a>
+      <a href="practice/">Free 20-Q Test</a>
       <a href="#tool">Technique Tool</a>
       <a href="#instructor">Instructor</a>
       <a href="#faq">FAQ</a>
@@ -486,6 +501,15 @@ details[open]{box-shadow:var(--shadow)}
     </div>
   </div>
 </div>
+
+<!-- FREE 20-QUESTION PRACTICE TEST -->
+<div class="pq-promo" id="free-practice-test"><div class="wrap">
+  <a class="pq-promo-card" href="practice/">
+    <span class="pq-promo-num"><b>20</b><small>questions</small></span>
+    <span class="pq-promo-txt"><span class="pq-promo-k">Free · no sign-up · original questions</span><strong>Free Practice Test · 20 Real-Exam-Style Questions</strong><span class="pq-promo-d">CAMRT- and ARRT-style physics, technique, positioning, radiation protection and patient care, plus sonography and nuclear medicine — answers and rationales included.</span></span>
+    <span class="pq-promo-go">Start the free test →</span>
+  </a>
+</div></div>
 
 <!-- ROUTER -->
 <section id="exams">
@@ -783,6 +807,7 @@ details[open]{box-shadow:var(--shadow)}
     <div class="panel rv">
       <div class="panel-head">
         <h2>Free practice — 5 registry-style questions</h2>
+        <p style="margin:6px 0 0;font-weight:700"><a href="practice/" style="color:#fbbf24">Want the full set? Free practice test — 20 real-exam-style questions →</a></p>
         <p>Written the way the registries write them: a clinical situation, one best answer, and the full reasoning shown the moment you answer. This is the First Pass style — try it before you pay for anything.</p>
       </div>
       <div class="panel-body">
@@ -1603,7 +1628,7 @@ x-s>i{display:block;font-style:inherit;white-space:pre}
   }
   R3(done);
   window.__n3d=done.length;
-})({"stat": "main b, main strong, .stat > span, .meta, .guide-meta, .pct, .count-pct, .pr-head span, .bar-fill > span, .faq-row > span", "inline": "", "exclude": "nav, header, footer, #quiz, #tool, form, .tool-result, .opt, .pr-axis, small, .src, .sources, summary, a[href^='tel'], a[href*='wa.me'], sub, sup, script, style","skip":new RegExp("\\(\\d{3}\\)\\s?\\d{3}-\\d{4}")});
+})({"stat": "main b, main strong, .stat > span, .meta, .guide-meta, .pct, .count-pct, .pr-head span, .bar-fill > span, .faq-row > span", "inline": "", "exclude": ".pq-promo-txt, nav, header, footer, #quiz, #tool, form, .tool-result, .opt, .pr-axis, small, .src, .sources, summary, a[href^='tel'], a[href*='wa.me'], sub, sup, script, style","skip":new RegExp("\\(\\d{3}\\)\\s?\\d{3}-\\d{4}")});
 </script>
 </body>
 </html>
